@@ -38,7 +38,7 @@ BACK=37.55
 F_LIP=-42.50
 B_LIP=40.20
 HALF=40.38
-WIN_Y = -4.
+WIN_Y = -2.75  # separate display switch bank from raised ESP shield
 WIN_X = 0.
 
 # Rear USB-C cutout sized for standard USB-C cable boots (~12 x 6.5 mm)

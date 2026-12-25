@@ -5,3 +5,4 @@ svgpathtools==1.8.0
 trimesh==5.2.5
 shapely>=2
 opencv-python-headless>=4
+Pillow>=10

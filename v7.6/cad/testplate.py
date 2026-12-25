@@ -20,10 +20,11 @@ def panels():
 def samples():
     gray=(p._rect(36,20.78,.9)-m.CS([q for q in p._grille(True)[1] if abs(q[:,0]).max()<=17 and abs(q[:,1]).max()<=9.39])).extrude(4)
     tile=m.box(-3.2,3.2,-3.2,3.2,0,4.6)-l.pocket().translate([0,0,4.6])
+    lid_tile=(m.rounded_box(6,6,4.60,1.2)-l.pocket(l.LID_GATE).rotate([0,0,-90]).translate([0,0,4.60]))
     return [save('00-Ports',[('Compact',100,105,[('Compact','sand',p.usb_gauge())]),
         ('Wide',150,105,[('Wide','sand',p.usb_gauge(True))]),
         ('Pocket A',99,133,[('Pocket A','sand',tile)]),
-        ('Pocket B',114,133,[('Pocket B','sand',tile)])]),
+        ('Pocket B',114,133,[('Pocket B','sand',lid_tile)])]),
         save('00-Grille',[('Grille',128,128,[('Gray','gold',gray.translate([0,0,.6])+m.box(-18,18,-10.39,10.39,0,.6))])])]
 
 if __name__=='__main__':

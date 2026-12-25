@@ -13,6 +13,7 @@ def build():
     shell=led.modify_shell(b.modify_shell(e.modify_shell(locks.rebuild(m.build_chassis()[0][2]))))
     lid=locks.rebuild(l.lid()[0][2],True)
     top=lid.rotate([0,180,0]).translate([0,0,30.4])
+    locks.check_closure(shell,top)
     fixed={'Shell':shell,'Gold lid':top,'Stand':b.foot().translate([0,0,-4.6]),
            'Halo':b.diffuser().translate([0,0,-3])}
     black=[('Stand','charcoal',b.foot())]+e.extra_parts()+l.display_keys()

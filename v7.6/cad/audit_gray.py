@@ -23,6 +23,7 @@ import cv2
 import numpy as np
 import shapely as sh
 import trimesh
+from scipy.spatial import cKDTree
 
 
 def metadata(node, key):
@@ -149,6 +150,17 @@ def check_layer(segments, low, high, centers):
     shape = np.ceil((high[:2] + 1 - origin) * scale).astype(int)
     mask = np.ones(shape[::-1], dtype=np.uint8)
     gray = segments[keep & (segments[:, 5] == 1)]
+    # Sample the narrowest bridge between each pair of 3 mm-pitch cells.
+    # This tests commanded extrusion coverage, not inter-bead fusion.
+    pairs = cKDTree(centers).query_pairs(3.01, output_type="ndarray")
+    mids = sh.points(centers[pairs].mean(1))
+    beads = sh.linestrings(gray[:, :4].reshape(-1, 2, 2))
+    mi, bi = sh.STRtree(beads).query(mids, predicate="dwithin", distance=.6)
+    gaps = np.full(len(mids), np.inf)
+    np.minimum.at(gaps, mi, sh.distance(mids[mi], beads[bi]) - gray[bi, 4] / 2)
+    if not len(gaps) or gaps.max() > .005:
+        raise ValueError(f"Check gray web midpoints: {len(gaps)} sampled, "
+                         f"{(gaps > .005).sum()} outside bead coverage by >5 microns")
     points = np.rint((gray[:, :4] - np.tile(origin, 2)) * scale).astype(int)
     widths = np.maximum(1, np.floor(gray[:, 4] * scale).astype(int) - 2)
     for (x, y, u, v), w in zip(points.tolist(), widths.tolist()):

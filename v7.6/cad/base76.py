@@ -171,4 +171,4 @@ def check(shell, lamps):
 
 if __name__ == "__main__":
     from model import build_chassis, downlights
-    check(build_chassis()[0][2], downlights())
+    check(modify_shell(build_chassis()[0][2]), downlights())

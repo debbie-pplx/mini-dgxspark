@@ -29,7 +29,9 @@ SITES = [
 
 def _move(part, site):
     _, x, y, turn, _ = site
-    return part.rotate([0, 0, turn]).translate([x, y, TOP])
+    # Keep the same replaceable key as the capacitor. Lower only the ESP
+    # landings to give .30 mm PCB headroom, matching the lid's USB stop.
+    return part.rotate([0, 0, turn]).translate([x, y, TOP-(.50 if site[0].startswith('ESP') else 0)])
 
 
 def _key(long_toe=False, flex=0):
@@ -61,7 +63,7 @@ def _key(long_toe=False, flex=0):
     return extrude_yz(p,0,KEY_W)
 
 
-def _landing():
+def _landing(esp=False):
     """Open-bottomed U-channel above the floor with two rigid side cheeks."""
     z0 = FLOOR_T - TOP
     # Shoulder ends at Y4.1; recess floor at Y3.2 for a Y3.5 catch.
@@ -70,6 +72,9 @@ def _landing():
          (3.2,-11.35),(4.1,-10.45),(4.1,-.55),(3.55,0),
          (2.9,0),(2.7,-.2),(2.7,-15.4),(1.1,-15.4),
          (1.1,-.2),(.9,0),(.50,0),(0,-.50)]
+    if esp:
+        # Keep the 45-degree release ramp and trim nominal lash by .2.
+        p[4:6]=[(3.2,-11.55),(4.1,-10.65)]
     body = extrude_yz(p,0,4.4)
     for sign in (-1,1):
         body += box(1.5,2.2,0,3.0,z0,0).scale([sign,1,1])
@@ -171,7 +176,7 @@ def modify_shell(shell):
     shell -= box(-22.6,-9.4,-19.6,-6.4,2.8,8.4)
     shell += _driver() + _capacitor()
     for s in SITES:
-        shell += _move(_landing(),s)
+        shell += _move(_landing(s[0].startswith('ESP')),s)
     return shell
 
 

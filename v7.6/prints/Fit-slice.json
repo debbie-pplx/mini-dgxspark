@@ -1,13 +1,13 @@
 {
   "Start-here-v7.6.3mf": {
-    "seconds": 11172,
-    "grams": 24.446,
+    "seconds": 11178,
+    "grams": 24.397,
     "plates": [
       {
         "id": 1,
         "name": "00-Ports",
-        "seconds": 1431,
-        "grams": 3.865,
+        "seconds": 1419,
+        "grams": 3.836,
         "changes": 0,
         "warning": "",
         "assignments": [
@@ -52,8 +52,8 @@
           {
             "filament_id": "GFA06",
             "id": 1,
-            "main_used_g": 3.864994525909424,
-            "total_used_g": 3.864994525909424
+            "main_used_g": 3.8355839252471924,
+            "total_used_g": 3.8355839252471924
           }
         ],
         "layer_height_mm": 0.12,
@@ -107,38 +107,38 @@
           },
           {
             "bbox": {
-              "depth": 6.400002479553223,
+              "depth": 6.0,
               "height": 4.599999904632568,
-              "width": 6.400001525878906,
-              "x": 107.80001831054688,
-              "y": 124.79998779296875,
+              "width": 6.0,
+              "x": 108.20001983642578,
+              "y": 125.0,
               "z": -2.3162840534496354e-09
             },
             "id": 17,
             "name": "Pocket B",
-            "triangle_count": 52
+            "triangle_count": 196
           }
         ],
         "feature_type_times": {
-          "Bottom surface": 73.89607238769531,
-          "Bridge": 71.64891815185547,
+          "Bottom surface": 73.52296447753906,
+          "Bridge": 71.2618637084961,
           "Custom": 403.78118896484375,
           "Flush": 26.0,
-          "Gap infill": 0.4954162538051605,
-          "Inner wall": 76.60281372070312,
-          "Internal solid infill": 277.0386962890625,
-          "Outer wall": 227.32476806640625,
-          "Overhang wall": 0.3593485355377197,
-          "Sparse infill": 90.16460418701172,
-          "Top surface": 112.16246795654297,
-          "Travel": 79.51142883300781,
-          "Undefined": 71.77745819091797
+          "Gap infill": 0.7047486901283264,
+          "Inner wall": 66.3146743774414,
+          "Internal solid infill": 275.5256042480469,
+          "Outer wall": 224.48941040039062,
+          "Overhang wall": 0.9124689102172852,
+          "Sparse infill": 89.98779296875,
+          "Top surface": 111.46167755126953,
+          "Travel": 82.31361389160156,
+          "Undefined": 74.57964324951172
         }
       },
       {
         "id": 2,
         "name": "00-Grille",
-        "seconds": 2495,
+        "seconds": 2494,
         "grams": 2.842,
         "changes": 0,
         "warning": "",
@@ -157,8 +157,8 @@
           {
             "filament_id": "GFA00",
             "id": 2,
-            "main_used_g": 2.842320442199707,
-            "total_used_g": 2.842320442199707
+            "main_used_g": 2.842334270477295,
+            "total_used_g": 2.842334270477295
           }
         ],
         "layer_height_mm": 0.12,
@@ -191,19 +191,19 @@
           "Flush": 26.0,
           "Gap infill": 4.518434047698975,
           "Inner wall": 384.4136962890625,
-          "Internal solid infill": 111.70867919921875,
+          "Internal solid infill": 111.02864837646484,
           "Outer wall": 854.195068359375,
           "Sparse infill": 56.60190963745117,
-          "Top surface": 63.21193313598633,
-          "Travel": 569.2005615234375,
-          "Undefined": 561.4666137695312
+          "Top surface": 58.21193313598633,
+          "Travel": 574.1978759765625,
+          "Undefined": 566.4639282226562
         }
       },
       {
         "id": 3,
         "name": "00-Boards",
-        "seconds": 6481,
-        "grams": 17.202,
+        "seconds": 6500,
+        "grams": 17.182,
         "changes": 0,
         "warning": "",
         "assignments": [
@@ -239,8 +239,8 @@
           {
             "filament_id": "GFA06",
             "id": 1,
-            "main_used_g": 17.20227813720703,
-            "total_used_g": 17.20227813720703
+            "main_used_g": 17.182201385498047,
+            "total_used_g": 17.182201385498047
           }
         ],
         "layer_height_mm": 0.12,
@@ -264,7 +264,7 @@
             },
             "id": 25,
             "name": "ESP gauge.stl",
-            "triangle_count": 1998
+            "triangle_count": 1986
           },
           {
             "bbox": {
@@ -294,19 +294,19 @@
           }
         ],
         "feature_type_times": {
-          "Bottom surface": 226.30572509765625,
+          "Bottom surface": 226.3061065673828,
           "Bridge": 186.03634643554688,
           "Custom": 402.54290771484375,
           "Flush": 26.0,
-          "Gap infill": 1.67500638961792,
-          "Inner wall": 1046.5433349609375,
-          "Internal solid infill": 903.513427734375,
-          "Outer wall": 2083.95166015625,
+          "Gap infill": 1.6751002073287964,
+          "Inner wall": 1045.5413818359375,
+          "Internal solid infill": 899.7844848632812,
+          "Outer wall": 2095.610595703125,
           "Overhang wall": 3.6641862392425537,
-          "Sparse infill": 373.85028076171875,
-          "Top surface": 358.59869384765625,
-          "Travel": 874.560302734375,
-          "Undefined": 868.0263671875
+          "Sparse infill": 373.0260925292969,
+          "Top surface": 358.7038879394531,
+          "Travel": 887.3541259765625,
+          "Undefined": 880.8201904296875
         }
       },
       {

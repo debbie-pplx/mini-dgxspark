@@ -1,13 +1,13 @@
 {
   "Mini-DGX-Spark-v7.6-P2S.3mf": {
-    "seconds": 36236,
-    "grams": 107.357,
+    "seconds": 36313,
+    "grams": 107.437,
     "plates": [
       {
         "id": 1,
         "name": "01-Gold",
-        "seconds": 17034,
-        "grams": 52.885,
+        "seconds": 17130,
+        "grams": 52.965,
         "changes": 0,
         "warning": "",
         "assignments": [
@@ -34,8 +34,8 @@
           {
             "filament_id": "GFA06",
             "id": 1,
-            "main_used_g": 52.885414123535156,
-            "total_used_g": 52.885414123535156
+            "main_used_g": 52.96499252319336,
+            "total_used_g": 52.96499252319336
           }
         ],
         "layer_height_mm": 0.12,
@@ -59,42 +59,42 @@
             },
             "id": 5,
             "name": "Shell.stl",
-            "triangle_count": 14192
+            "triangle_count": 14180
           },
           {
             "bbox": {
               "depth": 85.0,
-              "height": 6.920000076293945,
+              "height": 7.400000095367432,
               "width": 85.0,
               "x": 85.49999237060547,
               "y": 42.00000762939453,
-              "z": 1.8530275092132342e-09
+              "z": 2.3162840534496354e-09
             },
             "id": 9,
             "name": "Gold lid.stl",
-            "triangle_count": 2650
+            "triangle_count": 3226
           }
         ],
         "feature_type_times": {
-          "Bottom surface": 428.6600341796875,
-          "Bridge": 484.95611572265625,
+          "Bottom surface": 428.8268737792969,
+          "Bridge": 483.90899658203125,
           "Custom": 402.5635681152344,
           "Flush": 26.0,
-          "Gap infill": 4.739571571350098,
-          "Inner wall": 2481.2685546875,
-          "Internal solid infill": 2030.91943359375,
-          "Outer wall": 6246.84716796875,
-          "Overhang wall": 14.1842622756958,
-          "Sparse infill": 1960.0438232421875,
-          "Top surface": 877.2863159179688,
-          "Travel": 2083.110595703125,
-          "Undefined": 2076.57666015625
+          "Gap infill": 5.420722007751465,
+          "Inner wall": 2505.3037109375,
+          "Internal solid infill": 2016.5262451171875,
+          "Outer wall": 6297.955078125,
+          "Overhang wall": 14.097695350646973,
+          "Sparse infill": 1958.9066162109375,
+          "Top surface": 878.0108032226562,
+          "Travel": 2119.400146484375,
+          "Undefined": 2112.8662109375
         }
       },
       {
         "id": 2,
         "name": "02-Panels",
-        "seconds": 14079,
+        "seconds": 14072,
         "grams": 39.454,
         "changes": 54,
         "warning": "",
@@ -158,13 +158,13 @@
           {
             "filament_id": "GFA06",
             "id": 1,
-            "main_used_g": 2.649749279022217,
-            "total_used_g": 12.409980773925781
+            "main_used_g": 2.6497418880462646,
+            "total_used_g": 12.40997314453125
           },
           {
             "filament_id": "GFA00",
             "id": 2,
-            "main_used_g": 6.451826095581055,
+            "main_used_g": 6.451827049255371,
             "total_used_g": 15.747482299804688
           },
           {
@@ -226,25 +226,25 @@
         ],
         "feature_type_times": {
           "Bottom surface": 196.13436889648438,
-          "Bridge": 43.33817672729492,
+          "Bridge": 43.339115142822266,
           "Custom": 403.851806640625,
           "Flush": 4874.0791015625,
-          "Gap infill": 29.111963272094727,
-          "Inner wall": 1353.1495361328125,
-          "Internal solid infill": 616.0465087890625,
-          "Outer wall": 2885.02392578125,
+          "Gap infill": 29.18746566772461,
+          "Inner wall": 1353.1497802734375,
+          "Internal solid infill": 610.9370727539062,
+          "Outer wall": 2885.09912109375,
           "Overhang wall": 14.631932258605957,
-          "Prime tower": 906.5807495117188,
-          "Sparse infill": 196.8106231689453,
-          "Top surface": 299.1910095214844,
-          "Travel": 2267.626953125,
-          "Undefined": 2259.89306640625
+          "Prime tower": 906.5656127929688,
+          "Sparse infill": 196.6216278076172,
+          "Top surface": 298.9288330078125,
+          "Travel": 2266.1689453125,
+          "Undefined": 2258.43505859375
         }
       },
       {
         "id": 3,
         "name": "03-Black",
-        "seconds": 3565,
+        "seconds": 3553,
         "grams": 10.382,
         "changes": 0,
         "warning": "",
@@ -353,8 +353,8 @@
           {
             "filament_id": "GFA00",
             "id": 4,
-            "main_used_g": 10.381619453430176,
-            "total_used_g": 10.381619453430176
+            "main_used_g": 10.381600379943848,
+            "total_used_g": 10.381600379943848
           }
         ],
         "layer_height_mm": 0.12,
@@ -513,17 +513,17 @@
         ],
         "feature_type_times": {
           "Bottom surface": 105.96150207519531,
-          "Bridge": 96.22796630859375,
+          "Bridge": 96.2282943725586,
           "Custom": 403.635498046875,
           "Flush": 26.0,
           "Gap infill": 2.6529245376586914,
           "Inner wall": 399.5866394042969,
-          "Internal solid infill": 516.779541015625,
+          "Internal solid infill": 505.2961730957031,
           "Outer wall": 996.4647827148438,
-          "Sparse infill": 460.1430969238281,
+          "Sparse infill": 460.11602783203125,
           "Top surface": 196.27761840820312,
-          "Travel": 368.815185546875,
-          "Undefined": 361.2012023925781
+          "Travel": 368.7843017578125,
+          "Undefined": 361.1703186035156
         }
       },
       {
