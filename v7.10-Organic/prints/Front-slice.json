@@ -1,0 +1,120 @@
+{
+  "Spark-v7.10-Front.3mf": {
+    "seconds": 13713,
+    "grams": 29.864,
+    "plates": [
+      {
+        "id": 1,
+        "name": "Spark-v7.10-Front",
+        "seconds": 13713,
+        "grams": 29.864,
+        "changes": 40,
+        "warning": "",
+        "assignments": [
+          [
+            "Front",
+            [
+              [
+                "Diffuser",
+                3
+              ],
+              [
+                "Organic",
+                2
+              ],
+              [
+                "grips",
+                1
+              ],
+              [
+                "shadow",
+                4
+              ],
+              [
+                "signal",
+                3
+              ],
+              [
+                "type",
+                2
+              ]
+            ]
+          ]
+        ],
+        "filaments": [
+          {
+            "filament_id": "GFA06",
+            "id": 1,
+            "main_used_g": 1.7485476732254028,
+            "total_used_g": 11.158679962158203
+          },
+          {
+            "filament_id": "GFA00",
+            "id": 2,
+            "main_used_g": 6.241116046905518,
+            "total_used_g": 13.192986488342285
+          },
+          {
+            "filament_id": "GFA01",
+            "id": 3,
+            "main_used_g": 0.4925886392593384,
+            "total_used_g": 3.6466872692108154
+          },
+          {
+            "filament_id": "GFA00",
+            "id": 4,
+            "main_used_g": 1.1191742420196533,
+            "total_used_g": 1.8658703565597534
+          }
+        ],
+        "layer_height_mm": 0.12,
+        "tower_bbox_mm": [
+          [
+            174.53917,
+            189.53894000000003,
+            212.49308000000002,
+            226.56977
+          ]
+        ],
+        "first_layer_bbox_mm": [
+          87.99998000000001,
+          113.69999000000001,
+          212.49308000000002,
+          226.56977
+        ],
+        "support_used": false,
+        "objects": [
+          {
+            "bbox": {
+              "depth": 28.60000228881836,
+              "height": 4.599999904632568,
+              "width": 80.0,
+              "x": 87.99999237060547,
+              "y": 113.69999694824219,
+              "z": 7.907102750337458e-11
+            },
+            "id": 5,
+            "name": "Front",
+            "triangle_count": 67734
+          }
+        ],
+        "feature_type_times": {
+          "Bottom surface": 101.72802734375,
+          "Bridge": 21.477169036865234,
+          "Custom": 403.8271179199219,
+          "Flush": 3716.303466796875,
+          "Gap infill": 3.608018159866333,
+          "Inner wall": 316.3197326660156,
+          "Internal solid infill": 188.35044860839844,
+          "Outer wall": 5814.01806640625,
+          "Overhang wall": 2.1597514152526855,
+          "Prime tower": 692.9526977539062,
+          "Sparse infill": 83.35879516601562,
+          "Top surface": 171.30523681640625,
+          "Travel": 2204.838623046875,
+          "Undefined": 2197.104736328125
+        }
+      }
+    ]
+  }
+}

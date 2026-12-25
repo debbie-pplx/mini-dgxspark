@@ -1,0 +1,71 @@
+{
+  "Spark-v7.10-Sample.3mf": {
+    "seconds": 2534,
+    "grams": 2.063,
+    "plates": [
+      {
+        "id": 1,
+        "name": "Spark-v7.10-Sample",
+        "seconds": 2534,
+        "grams": 2.063,
+        "changes": 0,
+        "warning": "",
+        "assignments": [
+          [
+            "Sample",
+            [
+              [
+                "Organic",
+                2
+              ]
+            ]
+          ]
+        ],
+        "filaments": [
+          {
+            "filament_id": "GFA00",
+            "id": 2,
+            "main_used_g": 2.062563896179199,
+            "total_used_g": 2.062563896179199
+          }
+        ],
+        "layer_height_mm": 0.12,
+        "tower_bbox_mm": [],
+        "first_layer_bbox_mm": [
+          114.99998000000001,
+          119.99999000000001,
+          140.99998000000002,
+          135.99999000000003
+        ],
+        "support_used": false,
+        "objects": [
+          {
+            "bbox": {
+              "depth": 16.0,
+              "height": 4.599999904632568,
+              "width": 25.999998092651367,
+              "x": 114.99999237060547,
+              "y": 120.0,
+              "z": -2.3162840534496354e-09
+            },
+            "id": 5,
+            "name": "Sample",
+            "triangle_count": 13926
+          }
+        ],
+        "feature_type_times": {
+          "Bottom surface": 17.601905822753906,
+          "Custom": 403.7560729980469,
+          "Flush": 26.0,
+          "Gap infill": 0.7364538311958313,
+          "Inner wall": 185.3075714111328,
+          "Internal solid infill": 55.94527816772461,
+          "Outer wall": 1281.775390625,
+          "Top surface": 38.27458572387695,
+          "Travel": 531.9364013671875,
+          "Undefined": 524.2024536132812
+        }
+      }
+    ]
+  }
+}
