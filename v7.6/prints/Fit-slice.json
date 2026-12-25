@@ -1,0 +1,486 @@
+{
+  "Start-here-v7.6.3mf": {
+    "seconds": 11172,
+    "grams": 24.446,
+    "plates": [
+      {
+        "id": 1,
+        "name": "00-Ports",
+        "seconds": 1431,
+        "grams": 3.865,
+        "changes": 0,
+        "warning": "",
+        "assignments": [
+          [
+            "Compact",
+            [
+              [
+                "Compact",
+                1
+              ]
+            ]
+          ],
+          [
+            "Wide",
+            [
+              [
+                "Wide",
+                1
+              ]
+            ]
+          ],
+          [
+            "Pocket A",
+            [
+              [
+                "Pocket A",
+                1
+              ]
+            ]
+          ],
+          [
+            "Pocket B",
+            [
+              [
+                "Pocket B",
+                1
+              ]
+            ]
+          ]
+        ],
+        "filaments": [
+          {
+            "filament_id": "GFA06",
+            "id": 1,
+            "main_used_g": 3.864994525909424,
+            "total_used_g": 3.864994525909424
+          }
+        ],
+        "layer_height_mm": 0.12,
+        "tower_bbox_mm": [],
+        "first_layer_bbox_mm": [
+          107.80001000000001,
+          98.40001000000001,
+          148.19999,
+          157.59999000000002
+        ],
+        "support_used": false,
+        "objects": [
+          {
+            "bbox": {
+              "depth": 28.600006103515625,
+              "height": 2.200000047683716,
+              "width": 32.0,
+              "x": 116.19998931884766,
+              "y": 128.99998474121094,
+              "z": -3.8418579428878274e-09
+            },
+            "id": 5,
+            "name": "Compact",
+            "triangle_count": 288
+          },
+          {
+            "bbox": {
+              "depth": 28.600000381469727,
+              "height": 2.200000047683716,
+              "width": 32.0,
+              "x": 116.19998931884766,
+              "y": 98.40000915527344,
+              "z": -3.8418579428878274e-09
+            },
+            "id": 9,
+            "name": "Wide",
+            "triangle_count": 288
+          },
+          {
+            "bbox": {
+              "depth": 6.399992942810059,
+              "height": 4.599999904632568,
+              "width": 6.399999141693115,
+              "x": 107.80001068115234,
+              "y": 151.1999969482422,
+              "z": -2.3162840534496354e-09
+            },
+            "id": 13,
+            "name": "Pocket A",
+            "triangle_count": 52
+          },
+          {
+            "bbox": {
+              "depth": 6.400002479553223,
+              "height": 4.599999904632568,
+              "width": 6.400001525878906,
+              "x": 107.80001831054688,
+              "y": 124.79998779296875,
+              "z": -2.3162840534496354e-09
+            },
+            "id": 17,
+            "name": "Pocket B",
+            "triangle_count": 52
+          }
+        ],
+        "feature_type_times": {
+          "Bottom surface": 73.89607238769531,
+          "Bridge": 71.64891815185547,
+          "Custom": 403.78118896484375,
+          "Flush": 26.0,
+          "Gap infill": 0.4954162538051605,
+          "Inner wall": 76.60281372070312,
+          "Internal solid infill": 277.0386962890625,
+          "Outer wall": 227.32476806640625,
+          "Overhang wall": 0.3593485355377197,
+          "Sparse infill": 90.16460418701172,
+          "Top surface": 112.16246795654297,
+          "Travel": 79.51142883300781,
+          "Undefined": 71.77745819091797
+        }
+      },
+      {
+        "id": 2,
+        "name": "00-Grille",
+        "seconds": 2495,
+        "grams": 2.842,
+        "changes": 0,
+        "warning": "",
+        "assignments": [
+          [
+            "Grille",
+            [
+              [
+                "Gray",
+                2
+              ]
+            ]
+          ]
+        ],
+        "filaments": [
+          {
+            "filament_id": "GFA00",
+            "id": 2,
+            "main_used_g": 2.842320442199707,
+            "total_used_g": 2.842320442199707
+          }
+        ],
+        "layer_height_mm": 0.12,
+        "tower_bbox_mm": [],
+        "first_layer_bbox_mm": [
+          109.99999000000001,
+          117.60999000000001,
+          145.99999000000003,
+          138.38999
+        ],
+        "support_used": false,
+        "objects": [
+          {
+            "bbox": {
+              "depth": 20.779998779296875,
+              "height": 4.599999904632568,
+              "width": 36.00000762939453,
+              "x": 417.1999816894531,
+              "y": 117.61000061035156,
+              "z": -2.3162840534496354e-09
+            },
+            "id": 21,
+            "name": "Grille",
+            "triangle_count": 7716
+          }
+        ],
+        "feature_type_times": {
+          "Bottom surface": 28.830202102661133,
+          "Custom": 403.7478332519531,
+          "Flush": 26.0,
+          "Gap infill": 4.518434047698975,
+          "Inner wall": 384.4136962890625,
+          "Internal solid infill": 111.70867919921875,
+          "Outer wall": 854.195068359375,
+          "Sparse infill": 56.60190963745117,
+          "Top surface": 63.21193313598633,
+          "Travel": 569.2005615234375,
+          "Undefined": 561.4666137695312
+        }
+      },
+      {
+        "id": 3,
+        "name": "00-Boards",
+        "seconds": 6481,
+        "grams": 17.202,
+        "changes": 0,
+        "warning": "",
+        "assignments": [
+          [
+            "ESP gauge.stl",
+            [
+              [
+                "ESP gauge.stl",
+                1
+              ]
+            ]
+          ],
+          [
+            "Display gauge.stl",
+            [
+              [
+                "Display gauge.stl",
+                1
+              ]
+            ]
+          ],
+          [
+            "Compact port.stl",
+            [
+              [
+                "Compact port.stl",
+                1
+              ]
+            ]
+          ]
+        ],
+        "filaments": [
+          {
+            "filament_id": "GFA06",
+            "id": 1,
+            "main_used_g": 17.20227813720703,
+            "total_used_g": 17.20227813720703
+          }
+        ],
+        "layer_height_mm": 0.12,
+        "tower_bbox_mm": [],
+        "first_layer_bbox_mm": [
+          84.20001,
+          80.20001,
+          171.79998,
+          175.79999
+        ],
+        "support_used": false,
+        "objects": [
+          {
+            "bbox": {
+              "depth": 64.99999237060547,
+              "height": 28.600000381469727,
+              "width": 35.59999084472656,
+              "x": 136.1999969482422,
+              "y": -196.39999389648438,
+              "z": 9.265136213798542e-09
+            },
+            "id": 25,
+            "name": "ESP gauge.stl",
+            "triangle_count": 1998
+          },
+          {
+            "bbox": {
+              "depth": 80.0,
+              "height": 6.920000076293945,
+              "width": 49.999996185302734,
+              "x": 84.20001220703125,
+              "y": -211.40000915527344,
+              "z": 1.8530275092132342e-09
+            },
+            "id": 29,
+            "name": "Display gauge.stl",
+            "triangle_count": 1686
+          },
+          {
+            "bbox": {
+              "depth": 28.599994659423828,
+              "height": 2.200000047683716,
+              "width": 31.999998092651367,
+              "x": 136.19998168945312,
+              "y": -226.99998474121094,
+              "z": -3.8418579428878274e-09
+            },
+            "id": 33,
+            "name": "Compact port.stl",
+            "triangle_count": 288
+          }
+        ],
+        "feature_type_times": {
+          "Bottom surface": 226.30572509765625,
+          "Bridge": 186.03634643554688,
+          "Custom": 402.54290771484375,
+          "Flush": 26.0,
+          "Gap infill": 1.67500638961792,
+          "Inner wall": 1046.5433349609375,
+          "Internal solid infill": 903.513427734375,
+          "Outer wall": 2083.95166015625,
+          "Overhang wall": 3.6641862392425537,
+          "Sparse infill": 373.85028076171875,
+          "Top surface": 358.59869384765625,
+          "Travel": 874.560302734375,
+          "Undefined": 868.0263671875
+        }
+      },
+      {
+        "id": 4,
+        "name": "00-Keys",
+        "seconds": 765,
+        "grams": 0.537,
+        "changes": 0,
+        "warning": "",
+        "assignments": [
+          [
+            "ESP left key.stl",
+            [
+              [
+                "ESP left key.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "ESP right key.stl",
+            [
+              [
+                "ESP right key.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "Display key 1.stl",
+            [
+              [
+                "Display key 1.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "Display key 2.stl",
+            [
+              [
+                "Display key 2.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "Display key 3.stl",
+            [
+              [
+                "Display key 3.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "Display key 4.stl",
+            [
+              [
+                "Display key 4.stl",
+                4
+              ]
+            ]
+          ]
+        ],
+        "filaments": [
+          {
+            "filament_id": "GFA00",
+            "id": 4,
+            "main_used_g": 0.5370922088623047,
+            "total_used_g": 0.5370922088623047
+          }
+        ],
+        "layer_height_mm": 0.12,
+        "tower_bbox_mm": [],
+        "first_layer_bbox_mm": [
+          111.18258000000002,
+          116.25133000000001,
+          144.81745,
+          139.74866
+        ],
+        "support_used": false,
+        "objects": [
+          {
+            "bbox": {
+              "depth": 7.899999141693115,
+              "height": 2.4000000953674316,
+              "width": 15.999994277954102,
+              "x": 436.0174255371094,
+              "y": -175.35134887695312,
+              "z": 2.3162842754942403e-09
+            },
+            "id": 37,
+            "name": "ESP left key.stl",
+            "triangle_count": 84
+          },
+          {
+            "bbox": {
+              "depth": 7.899993896484375,
+              "height": 2.4000000953674316,
+              "width": 16.000015258789062,
+              "x": 436.0174255371094,
+              "y": -181.6942138671875,
+              "z": 2.3162842754942403e-09
+            },
+            "id": 41,
+            "name": "ESP right key.stl",
+            "triangle_count": 84
+          },
+          {
+            "bbox": {
+              "depth": 7.000003814697266,
+              "height": 2.880000114440918,
+              "width": 10.449986457824707,
+              "x": 441.56744384765625,
+              "y": -190.6942138671875,
+              "z": 2.7795410417752464e-09
+            },
+            "id": 45,
+            "name": "Display key 1.stl",
+            "triangle_count": 262
+          },
+          {
+            "bbox": {
+              "depth": 10.449996948242188,
+              "height": 2.880000114440918,
+              "width": 6.999993801116943,
+              "x": 427.0174560546875,
+              "y": -177.90133666992188,
+              "z": 2.7795410417752464e-09
+            },
+            "id": 49,
+            "name": "Display key 2.stl",
+            "triangle_count": 262
+          },
+          {
+            "bbox": {
+              "depth": 10.449996948242188,
+              "height": 2.880000114440918,
+              "width": 7.000011444091797,
+              "x": 418.382568359375,
+              "y": -177.90133666992188,
+              "z": 2.7795410417752464e-09
+            },
+            "id": 53,
+            "name": "Display key 3.stl",
+            "triangle_count": 262
+          },
+          {
+            "bbox": {
+              "depth": 12.339008331298828,
+              "height": 2.880000114440918,
+              "width": 12.339015007019043,
+              "x": 425.90399169921875,
+              "y": -191.19615173339844,
+              "z": 2.7795410417752464e-09
+            },
+            "id": 57,
+            "name": "Display key 4.stl",
+            "triangle_count": 262
+          }
+        ],
+        "feature_type_times": {
+          "Custom": 403.861572265625,
+          "Flush": 26.0,
+          "Gap infill": 0.7095479965209961,
+          "Inner wall": 83.60913848876953,
+          "Internal solid infill": 9.908442497253418,
+          "Outer wall": 173.38414001464844,
+          "Top surface": 2.372931957244873,
+          "Travel": 72.52000427246094,
+          "Undefined": 64.69603729248047
+        }
+      }
+    ]
+  }
+}

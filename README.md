@@ -1,4 +1,8 @@
-# Mini DGX Spark · v7.5
+# Mini DGX Spark
+
+The [v7.6 fit prototype](v7.6/) adds a compact USB opening, rounded grille cells, removable board retainers and a slide-lock base. Start with the [P2S fit tests](v7.6/prints/Start-here-v7.6.3mf) before printing the full enclosure. Physical validation is pending.
+
+## Previous revision · v7.5
 
 An 85 × 85 × 35 mm USB-C powered desk enclosure for an ESP32 and a 2.13-inch e-ink display. The front grille and rear panel slide into the gold shell from above. Bottom ledges support them, and the magnetic lid keeps them from sliding back out. Neither panel needs glue or screws.
 

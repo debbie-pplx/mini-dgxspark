@@ -1,0 +1,594 @@
+{
+  "Mini-DGX-Spark-v7.6-P2S.3mf": {
+    "seconds": 36236,
+    "grams": 107.357,
+    "plates": [
+      {
+        "id": 1,
+        "name": "01-Gold",
+        "seconds": 17034,
+        "grams": 52.885,
+        "changes": 0,
+        "warning": "",
+        "assignments": [
+          [
+            "Shell.stl",
+            [
+              [
+                "Shell.stl",
+                1
+              ]
+            ]
+          ],
+          [
+            "Gold lid.stl",
+            [
+              [
+                "Gold lid.stl",
+                1
+              ]
+            ]
+          ]
+        ],
+        "filaments": [
+          {
+            "filament_id": "GFA06",
+            "id": 1,
+            "main_used_g": 52.885414123535156,
+            "total_used_g": 52.885414123535156
+          }
+        ],
+        "layer_height_mm": 0.12,
+        "tower_bbox_mm": [],
+        "first_layer_bbox_mm": [
+          85.49998000000001,
+          42.0,
+          170.49999000000003,
+          213.99998000000002
+        ],
+        "support_used": false,
+        "objects": [
+          {
+            "bbox": {
+              "depth": 85.00000762939453,
+              "height": 28.600000381469727,
+              "width": 85.0,
+              "x": 85.5,
+              "y": 128.99998474121094,
+              "z": 9.265136213798542e-09
+            },
+            "id": 5,
+            "name": "Shell.stl",
+            "triangle_count": 14192
+          },
+          {
+            "bbox": {
+              "depth": 85.0,
+              "height": 6.920000076293945,
+              "width": 85.0,
+              "x": 85.49999237060547,
+              "y": 42.00000762939453,
+              "z": 1.8530275092132342e-09
+            },
+            "id": 9,
+            "name": "Gold lid.stl",
+            "triangle_count": 2650
+          }
+        ],
+        "feature_type_times": {
+          "Bottom surface": 428.6600341796875,
+          "Bridge": 484.95611572265625,
+          "Custom": 402.5635681152344,
+          "Flush": 26.0,
+          "Gap infill": 4.739571571350098,
+          "Inner wall": 2481.2685546875,
+          "Internal solid infill": 2030.91943359375,
+          "Outer wall": 6246.84716796875,
+          "Overhang wall": 14.1842622756958,
+          "Sparse infill": 1960.0438232421875,
+          "Top surface": 877.2863159179688,
+          "Travel": 2083.110595703125,
+          "Undefined": 2076.57666015625
+        }
+      },
+      {
+        "id": 2,
+        "name": "02-Panels",
+        "seconds": 14079,
+        "grams": 39.454,
+        "changes": 54,
+        "warning": "",
+        "assignments": [
+          [
+            "Front",
+            [
+              [
+                "Diffuser",
+                3
+              ],
+              [
+                "foam",
+                2
+              ],
+              [
+                "grips",
+                1
+              ],
+              [
+                "shadow",
+                4
+              ],
+              [
+                "signal",
+                3
+              ],
+              [
+                "type",
+                2
+              ]
+            ]
+          ],
+          [
+            "Rear",
+            [
+              [
+                "Backing",
+                4
+              ],
+              [
+                "Button",
+                4
+              ],
+              [
+                "Cellular grille",
+                2
+              ],
+              [
+                "Port trim",
+                1
+              ],
+              [
+                "Power lens",
+                3
+              ]
+            ]
+          ]
+        ],
+        "filaments": [
+          {
+            "filament_id": "GFA06",
+            "id": 1,
+            "main_used_g": 2.649749279022217,
+            "total_used_g": 12.409980773925781
+          },
+          {
+            "filament_id": "GFA00",
+            "id": 2,
+            "main_used_g": 6.451826095581055,
+            "total_used_g": 15.747482299804688
+          },
+          {
+            "filament_id": "GFA01",
+            "id": 3,
+            "main_used_g": 0.4999971091747284,
+            "total_used_g": 5.491030216217041
+          },
+          {
+            "filament_id": "GFA00",
+            "id": 4,
+            "main_used_g": 3.1181111335754395,
+            "total_used_g": 5.805752754211426
+          }
+        ],
+        "layer_height_mm": 0.12,
+        "tower_bbox_mm": [
+          [
+            174.49447000000004,
+            189.54261000000002,
+            218.01932000000005,
+            234.00336000000001
+          ]
+        ],
+        "first_layer_bbox_mm": [
+          87.99999000000001,
+          98.40001000000001,
+          218.01932000000005,
+          234.00336000000001
+        ],
+        "support_used": false,
+        "objects": [
+          {
+            "bbox": {
+              "depth": 28.600006103515625,
+              "height": 4.599999904632568,
+              "width": 79.99998474121094,
+              "x": 395.20001220703125,
+              "y": 128.99998474121094,
+              "z": 7.907102750337458e-11
+            },
+            "id": 13,
+            "name": "Front",
+            "triangle_count": 22844
+          },
+          {
+            "bbox": {
+              "depth": 28.600000381469727,
+              "height": 2.200000047683716,
+              "width": 80.00000762939453,
+              "x": 395.1999816894531,
+              "y": 98.40000915527344,
+              "z": 3.9535541507262906e-11
+            },
+            "id": 17,
+            "name": "Rear",
+            "triangle_count": 19664
+          }
+        ],
+        "feature_type_times": {
+          "Bottom surface": 196.13436889648438,
+          "Bridge": 43.33817672729492,
+          "Custom": 403.851806640625,
+          "Flush": 4874.0791015625,
+          "Gap infill": 29.111963272094727,
+          "Inner wall": 1353.1495361328125,
+          "Internal solid infill": 616.0465087890625,
+          "Outer wall": 2885.02392578125,
+          "Overhang wall": 14.631932258605957,
+          "Prime tower": 906.5807495117188,
+          "Sparse infill": 196.8106231689453,
+          "Top surface": 299.1910095214844,
+          "Travel": 2267.626953125,
+          "Undefined": 2259.89306640625
+        }
+      },
+      {
+        "id": 3,
+        "name": "03-Black",
+        "seconds": 3565,
+        "grams": 10.382,
+        "changes": 0,
+        "warning": "",
+        "assignments": [
+          [
+            "Stand.stl",
+            [
+              [
+                "Stand.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "Twin Jewel.stl",
+            [
+              [
+                "Twin Jewel.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "Driver front key.stl",
+            [
+              [
+                "Driver front key.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "Driver rear key.stl",
+            [
+              [
+                "Driver rear key.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "ESP left key.stl",
+            [
+              [
+                "ESP left key.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "ESP right key.stl",
+            [
+              [
+                "ESP right key.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "Capacitor key.stl",
+            [
+              [
+                "Capacitor key.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "Display key 1.stl",
+            [
+              [
+                "Display key 1.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "Display key 2.stl",
+            [
+              [
+                "Display key 2.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "Display key 3.stl",
+            [
+              [
+                "Display key 3.stl",
+                4
+              ]
+            ]
+          ],
+          [
+            "Display key 4.stl",
+            [
+              [
+                "Display key 4.stl",
+                4
+              ]
+            ]
+          ]
+        ],
+        "filaments": [
+          {
+            "filament_id": "GFA00",
+            "id": 4,
+            "main_used_g": 10.381619453430176,
+            "total_used_g": 10.381619453430176
+          }
+        ],
+        "layer_height_mm": 0.12,
+        "tower_bbox_mm": [],
+        "first_layer_bbox_mm": [
+          88.00000000000001,
+          85.22093000000001,
+          167.99998000000002,
+          170.77906000000002
+        ],
+        "support_used": false,
+        "objects": [
+          {
+            "bbox": {
+              "depth": 53.0,
+              "height": 7.099999904632568,
+              "width": 52.999996185302734,
+              "x": 114.99999237060547,
+              "y": -206.55670166015625,
+              "z": -2.3162840534496354e-09
+            },
+            "id": 21,
+            "name": "Stand.stl",
+            "triangle_count": 692
+          },
+          {
+            "bbox": {
+              "depth": 48.79999923706055,
+              "height": 6.0,
+              "width": 25.0,
+              "x": 88.0,
+              "y": -202.356689453125,
+              "z": 0.0
+            },
+            "id": 25,
+            "name": "Twin Jewel.stl",
+            "triangle_count": 2276
+          },
+          {
+            "bbox": {
+              "depth": 7.899997234344482,
+              "height": 2.4000000953674316,
+              "width": 15.99999713897705,
+              "x": 140.3978729248047,
+              "y": -151.5567169189453,
+              "z": 2.3162842754942403e-09
+            },
+            "id": 29,
+            "name": "Driver front key.stl",
+            "triangle_count": 100
+          },
+          {
+            "bbox": {
+              "depth": 7.899997711181641,
+              "height": 2.4000000953674316,
+              "width": 15.999999046325684,
+              "x": 122.39791107177734,
+              "y": -148.42115783691406,
+              "z": 2.3162842754942403e-09
+            },
+            "id": 33,
+            "name": "Driver rear key.stl",
+            "triangle_count": 100
+          },
+          {
+            "bbox": {
+              "depth": 7.899997711181641,
+              "height": 2.4000000953674316,
+              "width": 15.999999046325684,
+              "x": 104.40174102783203,
+              "y": -148.42115783691406,
+              "z": 2.3162842754942403e-09
+            },
+            "id": 37,
+            "name": "ESP left key.stl",
+            "triangle_count": 84
+          },
+          {
+            "bbox": {
+              "depth": 7.899998188018799,
+              "height": 2.4000000953674316,
+              "width": 16.000003814697266,
+              "x": 151.516845703125,
+              "y": -144.32093811035156,
+              "z": 2.3162842754942403e-09
+            },
+            "id": 41,
+            "name": "ESP right key.stl",
+            "triangle_count": 84
+          },
+          {
+            "bbox": {
+              "depth": 7.90000057220459,
+              "height": 2.4000000953674316,
+              "width": 16.000001907348633,
+              "x": 123.58799743652344,
+              "y": -216.45668029785156,
+              "z": 2.3162842754942403e-09
+            },
+            "id": 45,
+            "name": "Capacitor key.stl",
+            "triangle_count": 84
+          },
+          {
+            "bbox": {
+              "depth": 12.339011192321777,
+              "height": 2.880000114440918,
+              "width": 12.33901309967041,
+              "x": 107.5743637084961,
+              "y": -215.65150451660156,
+              "z": 2.7795410417752464e-09
+            },
+            "id": 49,
+            "name": "Display key 1.stl",
+            "triangle_count": 262
+          },
+          {
+            "bbox": {
+              "depth": 6.999996185302734,
+              "height": 2.880000114440918,
+              "width": 10.450002670288086,
+              "x": 141.5879669189453,
+              "y": -215.5566864013672,
+              "z": 2.7795410417752464e-09
+            },
+            "id": 53,
+            "name": "Display key 2.stl",
+            "triangle_count": 262
+          },
+          {
+            "bbox": {
+              "depth": 6.99999475479126,
+              "height": 2.880000114440918,
+              "width": 10.45000171661377,
+              "x": 118.11444854736328,
+              "y": -221.97906494140625,
+              "z": 2.7795410417752464e-09
+            },
+            "id": 57,
+            "name": "Display key 3.stl",
+            "triangle_count": 262
+          },
+          {
+            "bbox": {
+              "depth": 10.449995994567871,
+              "height": 2.880000114440918,
+              "width": 6.999996662139893,
+              "x": 100.00977325439453,
+              "y": -214.80665588378906,
+              "z": 2.7795410417752464e-09
+            },
+            "id": 61,
+            "name": "Display key 4.stl",
+            "triangle_count": 262
+          }
+        ],
+        "feature_type_times": {
+          "Bottom surface": 105.96150207519531,
+          "Bridge": 96.22796630859375,
+          "Custom": 403.635498046875,
+          "Flush": 26.0,
+          "Gap infill": 2.6529245376586914,
+          "Inner wall": 399.5866394042969,
+          "Internal solid infill": 516.779541015625,
+          "Outer wall": 996.4647827148438,
+          "Sparse infill": 460.1430969238281,
+          "Top surface": 196.27761840820312,
+          "Travel": 368.815185546875,
+          "Undefined": 361.2012023925781
+        }
+      },
+      {
+        "id": 4,
+        "name": "04-Halo",
+        "seconds": 1558,
+        "grams": 4.636,
+        "changes": 0,
+        "warning": "",
+        "assignments": [
+          [
+            "Halo.stl",
+            [
+              [
+                "Halo.stl",
+                3
+              ]
+            ]
+          ]
+        ],
+        "filaments": [
+          {
+            "filament_id": "GFA01",
+            "id": 3,
+            "main_used_g": 4.636054992675781,
+            "total_used_g": 4.636054992675781
+          }
+        ],
+        "layer_height_mm": 0.12,
+        "tower_bbox_mm": [],
+        "first_layer_bbox_mm": [
+          86.99999000000001,
+          86.99999000000001,
+          168.99999000000003,
+          168.99999000000003
+        ],
+        "support_used": false,
+        "objects": [
+          {
+            "bbox": {
+              "depth": 82.0,
+              "height": 3.0,
+              "width": 82.00000762939453,
+              "x": 394.1999816894531,
+              "y": -220.1999969482422,
+              "z": 0.0
+            },
+            "id": 65,
+            "name": "Halo.stl",
+            "triangle_count": 832
+          }
+        ],
+        "feature_type_times": {
+          "Bottom surface": 155.72874450683594,
+          "Custom": 403.8641357421875,
+          "Flush": 26.0,
+          "Gap infill": 0.5547868609428406,
+          "Inner wall": 21.563152313232422,
+          "Internal solid infill": 155.47940063476562,
+          "Outer wall": 497.18798828125,
+          "Top surface": 257.3135986328125,
+          "Travel": 48.4176139831543,
+          "Undefined": 40.599647521972656
+        }
+      }
+    ]
+  }
+}
